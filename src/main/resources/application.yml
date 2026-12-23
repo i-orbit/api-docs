@@ -14,6 +14,9 @@ knife4j:
       - name: iam
         uri: iam:30702
         location: /v3/api-docs
+      - name: message
+        uri: message:30704
+        location: /v3/api-docs
 
 management:
   endpoints:
