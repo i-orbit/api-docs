@@ -3,20 +3,17 @@ spring:
     name: api-docs
 server:
   port: 30700
-knife4j:
-  enableAggregation: true
-  cloud:
-    enable: true
-    routes:
+
+springdoc:
+  swagger-ui:
+    urls-primary-name: iam
+    urls:
       - name: core
-        uri: core:30701
-        location: /v3/api-docs
+        url: ${CORE_API_DOCS_URL:/core/v3/api-docs}
       - name: iam
-        uri: iam:30702
-        location: /v3/api-docs
+        url: ${IAM_API_DOCS_URL:/iam/v3/api-docs}
       - name: message
-        uri: message:30704
-        location: /v3/api-docs
+        url: ${MESSAGE_API_DOCS_URL:/message/v3/api-docs}
 
 management:
   endpoints:
